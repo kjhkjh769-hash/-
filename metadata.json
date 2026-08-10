@@ -1,0 +1,6 @@
+{
+  "name": "사회초년생 가계부",
+  "description": "사회 초년생을 위한 직관적이고 깔끔한 자산 및 지출 관리 가계부",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
